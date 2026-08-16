@@ -7,11 +7,10 @@ public class BorderLayoutExample {
         
         JFrame frame = new JFrame("BorderLayout Example");
         frame.setSize(400, 300);
-        frame.setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE); // Make frame closable
+        frame.setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
 
        
-        frame.setLayout(new BorderLayout());
-
+        frame.setLayout(new BorderLayout());
        
         JButton northButton = new JButton("North");
         JButton southButton = new JButton("South");
